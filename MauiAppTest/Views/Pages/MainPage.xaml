@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:tabs="http://sharpnado.com"
+             xmlns:views="clr-namespace:MauiAppTest.Views.Tabs"
+             xmlns:vm="clr-namespace:MauiAppTest.ViewModels"
+             xmlns:sel="clr-namespace:MauiAppTest.Selectors"
+             x:Class="MauiAppTest.Views.Pages.MainPage"
+             x:DataType="vm:MainPageViewModel">
+
+    <ContentPage.Resources>
+        <!-- Wire up your views to templates -->
+        <DataTemplate x:Key="HomeTemplate">
+            <views:HomeView />
+        </DataTemplate>
+        <DataTemplate x:Key="RecipesTemplate">
+            <views:RecipesView />
+        </DataTemplate>
+        <DataTemplate x:Key="ChatbotTemplate">
+            <views:ChatbotView />
+        </DataTemplate>
+        <DataTemplate x:Key="NotificationsTemplate">
+            <views:NotificationsView />
+        </DataTemplate>
+        <DataTemplate x:Key="ProfileTemplate">
+            <views:ProfileView />
+        </DataTemplate>
+
+        <!-- Selector picks the right template per tab string -->
+        <sel:TabTemplateSelector x:Key="TabSelector"
+            HomeTemplate="{StaticResource HomeTemplate}"
+            RecipesTemplate="{StaticResource RecipesTemplate}"
+            ChatbotTemplate="{StaticResource ChatbotTemplate}"
+            NotificationsTemplate="{StaticResource NotificationsTemplate}"
+            ProfileTemplate="{StaticResource ProfileTemplate}" />
+    </ContentPage.Resources>
+
+    <Grid RowDefinitions="*, Auto">
+
+        <!-- CarouselView now knows which template to use per item -->
+        <CarouselView x:Name="TabCarousel"
+                      ItemsSource="{Binding TabNames}"
+                      Position="{Binding SelectedViewIndex, Mode=TwoWay}"
+                      ItemTemplate="{StaticResource TabSelector}"
+                      VerticalOptions="Fill"
+                      HorizontalOptions="Fill"
+                      HorizontalScrollBarVisibility="Never"
+                      Loop="False"
+                      IsScrollAnimated="False"/>
+
+        <!-- Bottom Tab Bar -->
+        <tabs:TabHostView Grid.Row="1"
+                          SelectedIndex="{Binding SelectedTabIndex, Mode=TwoWay}"
+                          SelectedTabIndexChanged="OnTabTapped"
+                          HeightRequest="60">
+
+            <tabs:MaterialUnderlinedTabItem Label="Home">
+                
+            </tabs:MaterialUnderlinedTabItem>
+
+            <tabs:MaterialUnderlinedTabItem Label="Recipes">
+                
+            </tabs:MaterialUnderlinedTabItem>
+
+            <tabs:MaterialUnderlinedTabItem Label="Chatbot">
+                
+            </tabs:MaterialUnderlinedTabItem>
+
+            <tabs:MaterialUnderlinedTabItem Label="Notifications">
+                
+            </tabs:MaterialUnderlinedTabItem>
+
+            <tabs:MaterialUnderlinedTabItem Label="Profile">
+                
+            </tabs:MaterialUnderlinedTabItem>
+            
+        </tabs:TabHostView>
+
+    </Grid>
+
+</ContentPage>

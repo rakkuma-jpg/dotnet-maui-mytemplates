@@ -1,0 +1,15 @@
+<api>
+  <jcw-types>
+    <type name="MainActivity" package="crc64dec11808cf427523" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiAppCompatActivity" partial_assembly_qualified_name="MauiAppTest.MainActivity, MauiAppTest">
+      <constructors>
+        <constructor name="MainActivity" method="n_.ctor:()V:" jni_signature="()V" managed_parameters="" retval="void" is_dynamically_registered="True" />
+        <constructor name="MainActivity" method="n_.ctor:(I)V:" jni_signature="(I)V" managed_parameters="System.Int32, System.Private.CoreLib" params="int p0" retval="void" is_dynamically_registered="True" super_call="p0" activate_call="p0" />
+      </constructors>
+    </type>
+    <type name="MainApplication" package="crc64dec11808cf427523" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiApplication" is_application="True" partial_assembly_qualified_name="MauiAppTest.MainApplication, MauiAppTest" application_constructor="MainApplication" />
+  </jcw-types>
+  <acw-types partial-assembly-name="MauiAppTest" module-name="MauiAppTest.dll">
+    <type assembly-qualified-name="MauiAppTest.MainActivity, MauiAppTest, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="mauiapptest.MainActivity" java-key="crc64dec11808cf427523.MainActivity" managed-key="MauiAppTest.MainActivity" partial-assembly-qualified-name="MauiAppTest.MainActivity, MauiAppTest" />
+    <type assembly-qualified-name="MauiAppTest.MainApplication, MauiAppTest, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="mauiapptest.MainApplication" java-key="crc64dec11808cf427523.MainApplication" managed-key="MauiAppTest.MainApplication" partial-assembly-qualified-name="MauiAppTest.MainApplication, MauiAppTest" />
+  </acw-types>
+</api>

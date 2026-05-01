@@ -1,0 +1,234 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ghost\\Projects\\MauiAppTest\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0CB3B037-D9C4-235C-B975-67DC9A615875}|MauiAppTest.csproj|c:\\users\\ghost\\projects\\mauiapptest\\views\\tabs\\homeview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0CB3B037-D9C4-235C-B975-67DC9A615875}|MauiAppTest.csproj|solutionrelative:views\\tabs\\homeview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CB3B037-D9C4-235C-B975-67DC9A615875}|MauiAppTest.csproj|c:\\users\\ghost\\projects\\mauiapptest\\views\\tabs\\chatbotview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0CB3B037-D9C4-235C-B975-67DC9A615875}|MauiAppTest.csproj|solutionrelative:views\\tabs\\chatbotview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CB3B037-D9C4-235C-B975-67DC9A615875}|MauiAppTest.csproj|c:\\users\\ghost\\projects\\mauiapptest\\views\\tabs\\profileview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0CB3B037-D9C4-235C-B975-67DC9A615875}|MauiAppTest.csproj|solutionrelative:views\\tabs\\profileview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CB3B037-D9C4-235C-B975-67DC9A615875}|MauiAppTest.csproj|c:\\users\\ghost\\projects\\mauiapptest\\views\\tabs\\recipesview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0CB3B037-D9C4-235C-B975-67DC9A615875}|MauiAppTest.csproj|solutionrelative:views\\tabs\\recipesview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CB3B037-D9C4-235C-B975-67DC9A615875}|MauiAppTest.csproj|c:\\users\\ghost\\projects\\mauiapptest\\views\\tabs\\notificationsview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0CB3B037-D9C4-235C-B975-67DC9A615875}|MauiAppTest.csproj|solutionrelative:views\\tabs\\notificationsview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CB3B037-D9C4-235C-B975-67DC9A615875}|MauiAppTest.csproj|c:\\users\\ghost\\projects\\mauiapptest\\selectors\\tabtemplateselector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CB3B037-D9C4-235C-B975-67DC9A615875}|MauiAppTest.csproj|solutionrelative:selectors\\tabtemplateselector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CB3B037-D9C4-235C-B975-67DC9A615875}|MauiAppTest.csproj|c:\\users\\ghost\\projects\\mauiapptest\\viewmodels\\mainpageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CB3B037-D9C4-235C-B975-67DC9A615875}|MauiAppTest.csproj|solutionrelative:viewmodels\\mainpageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CB3B037-D9C4-235C-B975-67DC9A615875}|MauiAppTest.csproj|c:\\users\\ghost\\projects\\mauiapptest\\views\\pages\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CB3B037-D9C4-235C-B975-67DC9A615875}|MauiAppTest.csproj|solutionrelative:views\\pages\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CB3B037-D9C4-235C-B975-67DC9A615875}|MauiAppTest.csproj|c:\\users\\ghost\\projects\\mauiapptest\\views\\pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0CB3B037-D9C4-235C-B975-67DC9A615875}|MauiAppTest.csproj|solutionrelative:views\\pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CB3B037-D9C4-235C-B975-67DC9A615875}|MauiAppTest.csproj|c:\\users\\ghost\\projects\\mauiapptest\\views\\tabs\\recipesview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CB3B037-D9C4-235C-B975-67DC9A615875}|MauiAppTest.csproj|solutionrelative:views\\tabs\\recipesview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CB3B037-D9C4-235C-B975-67DC9A615875}|MauiAppTest.csproj|c:\\users\\ghost\\projects\\mauiapptest\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0CB3B037-D9C4-235C-B975-67DC9A615875}|MauiAppTest.csproj|solutionrelative:appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CB3B037-D9C4-235C-B975-67DC9A615875}|MauiAppTest.csproj|c:\\users\\ghost\\projects\\mauiapptest\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CB3B037-D9C4-235C-B975-67DC9A615875}|MauiAppTest.csproj|solutionrelative:mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 388,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TabTemplateSelector.cs",
+              "DocumentMoniker": "C:\\Users\\Ghost\\Projects\\MauiAppTest\\Selectors\\TabTemplateSelector.cs",
+              "RelativeDocumentMoniker": "Selectors\\TabTemplateSelector.cs",
+              "ToolTip": "C:\\Users\\Ghost\\Projects\\MauiAppTest\\Selectors\\TabTemplateSelector.cs",
+              "RelativeToolTip": "Selectors\\TabTemplateSelector.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T13:56:53.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainPageViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Ghost\\Projects\\MauiAppTest\\ViewModels\\MainPageViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\MainPageViewModel.cs",
+              "ToolTip": "C:\\Users\\Ghost\\Projects\\MauiAppTest\\ViewModels\\MainPageViewModel.cs",
+              "RelativeToolTip": "ViewModels\\MainPageViewModel.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAA3wDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T12:49:34.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProfileView.xaml",
+              "DocumentMoniker": "C:\\Users\\Ghost\\Projects\\MauiAppTest\\Views\\Tabs\\ProfileView.xaml",
+              "RelativeDocumentMoniker": "Views\\Tabs\\ProfileView.xaml",
+              "ToolTip": "C:\\Users\\Ghost\\Projects\\MauiAppTest\\Views\\Tabs\\ProfileView.xaml",
+              "RelativeToolTip": "Views\\Tabs\\ProfileView.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-01T12:49:07.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RecipesView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Ghost\\Projects\\MauiAppTest\\Views\\Tabs\\RecipesView.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\Tabs\\RecipesView.xaml.cs",
+              "ToolTip": "C:\\Users\\Ghost\\Projects\\MauiAppTest\\Views\\Tabs\\RecipesView.xaml.cs",
+              "RelativeToolTip": "Views\\Tabs\\RecipesView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T12:48:24.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NotificationsView.xaml",
+              "DocumentMoniker": "C:\\Users\\Ghost\\Projects\\MauiAppTest\\Views\\Tabs\\NotificationsView.xaml",
+              "RelativeDocumentMoniker": "Views\\Tabs\\NotificationsView.xaml",
+              "ToolTip": "C:\\Users\\Ghost\\Projects\\MauiAppTest\\Views\\Tabs\\NotificationsView.xaml",
+              "RelativeToolTip": "Views\\Tabs\\NotificationsView.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-01T12:48:07.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ChatbotView.xaml",
+              "DocumentMoniker": "C:\\Users\\Ghost\\Projects\\MauiAppTest\\Views\\Tabs\\ChatbotView.xaml",
+              "RelativeDocumentMoniker": "Views\\Tabs\\ChatbotView.xaml",
+              "ToolTip": "C:\\Users\\Ghost\\Projects\\MauiAppTest\\Views\\Tabs\\ChatbotView.xaml*",
+              "RelativeToolTip": "Views\\Tabs\\ChatbotView.xaml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-01T12:45:44.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RecipesView.xaml",
+              "DocumentMoniker": "C:\\Users\\Ghost\\Projects\\MauiAppTest\\Views\\Tabs\\RecipesView.xaml",
+              "RelativeDocumentMoniker": "Views\\Tabs\\RecipesView.xaml",
+              "ToolTip": "C:\\Users\\Ghost\\Projects\\MauiAppTest\\Views\\Tabs\\RecipesView.xaml",
+              "RelativeToolTip": "Views\\Tabs\\RecipesView.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-01T12:45:26.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeView.xaml",
+              "DocumentMoniker": "C:\\Users\\Ghost\\Projects\\MauiAppTest\\Views\\Tabs\\HomeView.xaml",
+              "RelativeDocumentMoniker": "Views\\Tabs\\HomeView.xaml",
+              "ToolTip": "C:\\Users\\Ghost\\Projects\\MauiAppTest\\Views\\Tabs\\HomeView.xaml",
+              "RelativeToolTip": "Views\\Tabs\\HomeView.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-01T12:45:08.648Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\Ghost\\Projects\\MauiAppTest\\AppShell.xaml",
+              "RelativeDocumentMoniker": "AppShell.xaml",
+              "ToolTip": "C:\\Users\\Ghost\\Projects\\MauiAppTest\\AppShell.xaml",
+              "RelativeToolTip": "AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-01T11:08:52.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Ghost\\Projects\\MauiAppTest\\Views\\Pages\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\Pages\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Ghost\\Projects\\MauiAppTest\\Views\\Pages\\MainPage.xaml.cs",
+              "RelativeToolTip": "Views\\Pages\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T11:07:54.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Ghost\\Projects\\MauiAppTest\\Views\\Pages\\MainPage.xaml",
+              "RelativeDocumentMoniker": "Views\\Pages\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\Ghost\\Projects\\MauiAppTest\\Views\\Pages\\MainPage.xaml",
+              "RelativeToolTip": "Views\\Pages\\MainPage.xaml",
+              "ViewState": "AgIAACIAAAAAAAAAAADwvzkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-01T11:07:44.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\Ghost\\Projects\\MauiAppTest\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "MauiProgram.cs",
+              "ToolTip": "C:\\Users\\Ghost\\Projects\\MauiAppTest\\MauiProgram.cs",
+              "RelativeToolTip": "MauiProgram.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAowBYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T08:23:19.344Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
