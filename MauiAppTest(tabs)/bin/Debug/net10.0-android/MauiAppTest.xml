@@ -1,0 +1,57 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>MauiAppTest</name>
+    </assembly>
+    <members>
+        <member name="T:MauiAppTest.ViewModels.MainViewModel">
+            <inheritdoc/>
+        </member>
+        <member name="P:MauiAppTest.ViewModels.MainViewModel.SelectedTabIndex">
+            <inheritdoc cref="F:MauiAppTest.ViewModels.MainViewModel.selectedTabIndex"/>
+        </member>
+        <member name="P:MauiAppTest.ViewModels.MainViewModel.SelectedViewIndex">
+            <inheritdoc cref="F:MauiAppTest.ViewModels.MainViewModel.selectedViewIndex"/>
+        </member>
+        <member name="M:MauiAppTest.ViewModels.MainViewModel.OnSelectedTabIndexChanged(System.Int32)">
+            <summary>Executes the logic for when <see cref="P:MauiAppTest.ViewModels.MainViewModel.SelectedTabIndex"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:MauiAppTest.ViewModels.MainViewModel.SelectedTabIndex"/> is changed.</remarks>
+        </member>
+        <member name="M:MauiAppTest.ViewModels.MainViewModel.OnSelectedViewIndexChanged(System.Int32)">
+            <summary>Executes the logic for when <see cref="P:MauiAppTest.ViewModels.MainViewModel.SelectedViewIndex"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:MauiAppTest.ViewModels.MainViewModel.SelectedViewIndex"/> is changed.</remarks>
+        </member>
+        <member name="T:MauiAppTest.Resource">
+            <summary>
+            Android Resource Designer class.
+            Exposes the Android Resource designer assembly into the project Namespace.
+            </summary>
+        </member>
+        <member name="T:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs">
+            <summary>
+            A helper type providing cached, reusable <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instances
+            for all properties generated with <see cref="T:CommunityToolkit.Mvvm.ComponentModel.ObservablePropertyAttribute"/>.
+            </summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.SelectedTabIndex">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "SelectedTabIndex" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.SelectedViewIndex">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "SelectedViewIndex" generated properties.</summary>
+        </member>
+        <member name="T:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs">
+            <summary>
+            A helper type providing cached, reusable <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instances
+            for all properties generated with <see cref="T:CommunityToolkit.Mvvm.ComponentModel.ObservablePropertyAttribute"/>.
+            </summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.SelectedTabIndex">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "SelectedTabIndex" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.SelectedViewIndex">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "SelectedViewIndex" generated properties.</summary>
+        </member>
+    </members>
+</doc>
